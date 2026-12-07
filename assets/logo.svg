@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="The Coffee Bean circular logo with a steaming cup">
+  <!-- TODO(owner): replace this placeholder badge with the cafe's original logo file. -->
+  <title>The Coffee Bean</title>
+  <defs>
+    <path id="logo-arc-top" d="M 13 60 A 47 47 0 1 1 107 60"/>
+    <path id="logo-arc-bottom" d="M 17 60 A 43 43 0 0 0 103 60"/>
+  </defs>
+
+  <circle cx="60" cy="60" r="58" fill="#4A2C1D"/>
+  <circle cx="60" cy="60" r="53" fill="none" stroke="#D4952F" stroke-width="1.4"/>
+  <circle cx="60" cy="60" r="37" fill="#FFF4DC"/>
+  <circle cx="60" cy="60" r="37" fill="none" stroke="#D4952F" stroke-width="1"/>
+
+  <text fill="#FFF4DC" font-family="Georgia, 'Times New Roman', serif" font-size="9.4" font-weight="700" letter-spacing="2.4">
+    <textPath href="#logo-arc-top" startOffset="50%" text-anchor="middle">THE COFFEE BEAN</textPath>
+  </text>
+  <text fill="#D4952F" font-family="Georgia, 'Times New Roman', serif" font-size="5.4" font-weight="700" letter-spacing="2">
+    <textPath href="#logo-arc-bottom" startOffset="50%" text-anchor="middle">VASAI WEST</textPath>
+  </text>
+
+  <!-- cup -->
+  <g>
+    <path d="M49 48h22v17.5a8.5 8.5 0 0 1-8.5 8.5h-5A8.5 8.5 0 0 1 49 65.5Z" fill="#D4952F"/>
+    <path d="M50.5 49.5h19v16a7 7 0 0 1-7 7h-5a7 7 0 0 1-7-7Z" fill="#4A2C1D"/>
+    <ellipse cx="60" cy="50" rx="9.5" ry="2.4" fill="#F3E3C3"/>
+    <path d="M71 53.5h3.2a4.8 4.8 0 0 1 0 9.6H71" fill="none" stroke="#D4952F" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M43 79.5h34" stroke="#4A2C1D" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M47 75.5h26" stroke="#D4952F" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M55 43c-2.4-3.4 2.4-5 0-8.4" fill="none" stroke="#D4952F" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M61.5 43c-2.4-3.4 2.4-5 0-8.4" fill="none" stroke="#D4952F" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M68 43c-2.4-3.4 2.4-5 0-8.4" fill="none" stroke="#D4952F" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>

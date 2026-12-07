@@ -1,0 +1,10 @@
+{
+  "name": "the-coffee-bean",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Coffee Bean - a neighbourhood cafe in Vasai West, Maharashtra",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | The Coffee Bean</title>
+  <meta name="description" content="This page isn't on the menu. Head back to The Coffee Bean in Vasai West for coffee, shakes and board games.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#4A2C1D">
+  <link rel="canonical" href="https://thecoffeebean.in/404.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="The Coffee Bean — home">
+        <img src="assets/logo.svg" alt="" width="46" height="46">
+        <span class="brand-text">
+          <span class="brand-name">The Coffee <span>Bean</span></span>
+          <span class="brand-tag">coffee &middot; chess &middot; good company</span>
+        </span>
+      </a>
+      <div class="nav-cta">
+        <a class="btn btn-caramel btn-sm" href="book.html">Book a table</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="notfound" aria-labelledby="notfound-title">
+      <div>
+        <span class="accent">Wrong turn?</span>
+        <h1 id="notfound-title">This cup isn't on the menu.</h1>
+        <p>The page you were looking for has moved, or maybe it was never here. The coffee still is.</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-caramel btn-lg" href="index.html">
+            Back to the cafe
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-outline-espresso btn-lg" href="menu.html">See the menu</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> The Coffee Bean. Vasai West &amp; Nalasopara West.</span>
+        <div class="legal">
+          <a href="index.html#visit">Visit</a>
+          <a href="book.html">Book a table</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll("[data-year]").forEach(function (el) {
+      el.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
