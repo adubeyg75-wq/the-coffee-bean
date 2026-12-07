@@ -33,14 +33,22 @@ This is a static site. Upload the whole folder to any static host:
 
 - **Netlify** — drag the folder into the dashboard, or connect the repo. No build command; publish directory is the project root.
 - **Vercel** — import the repo, framework preset “Other”, output directory `.`.
-- **GitHub Pages** — push the folder to a repository and enable Pages on the branch (root).
+- **GitHub Pages** — push the folder to a repository and enable Pages on the branch (root). This site is currently published this way (see below).
 - **Cloudflare Pages** — upload the folder, no build step.
 
 After deploying:
 
 1. Point the domain at the host.
-2. If the final domain is **not** `thecoffeebean.in`, update the canonical URL, Open Graph/Twitter URLs, JSON-LD `url`/`image` values, `sitemap.xml` and `robots.txt`.
+2. If the final domain is **not** the one used in the files, update the canonical URL, Open Graph/Twitter URLs, JSON-LD `url`/`image` values, `sitemap.xml` and `robots.txt`.
 3. Submit `sitemap.xml` in Google Search Console.
+
+### Live GitHub Pages preview
+
+The site is published from the **`adubeyg75-wq/the-coffee-bean`** repository (public, `main` branch, repo root):
+
+**<https://adubeyg75-wq.github.io/the-coffee-bean/>**
+
+The absolute URLs in the pages, `sitemap.xml` and `robots.txt` currently use this preview URL so link previews work when the link is shared. When the cafe's real domain goes live, replace `https://adubeyg75-wq.github.io/the-coffee-bean` with that domain everywhere.
 
 The contact form has **no backend**. It validates the fields, builds a prefilled WhatsApp message and opens `wa.me`. Nothing is stored on the server.
 
@@ -130,7 +138,7 @@ These are intentionally left visible on the page or in comments so nothing is gu
 - [ ] **Replace the placeholder logo** at `assets/logo.svg` with the cafe’s original logo file. The favicon and OG image may need regenerating to match.
 - [ ] **Confirm table-holding/booking policy** and whether a real booking system is wanted later.
 - [ ] **Check menu prices** include/exclude taxes or service charge.
-- [ ] **Update canonical/OG/JSON-LD URLs** if the live domain is not `https://thecoffeebean.in/`.
+- [ ] **Update canonical/OG/JSON-LD URLs** when the real domain is connected. They currently point at the GitHub Pages preview.
 - [ ] **Add a second map pin** for the Gass Road outlet once the exact address is known.
 
 ---

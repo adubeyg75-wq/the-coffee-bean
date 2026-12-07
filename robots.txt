@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thecoffeebean.in/sitemap.xml
+Sitemap: https://adubeyg75-wq.github.io/the-coffee-bean/sitemap.xml
